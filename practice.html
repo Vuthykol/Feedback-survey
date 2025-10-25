@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="practice.css">
+</head>
+<body>
+    <main>
+        
+        <h1>
+            Feedback Survey Form
+        </h1>
+    <form action="">
+       <label for="Name" id="name">Name</label>
+       <input type="text" name="name" id="name" required>
+
+       <label for="Email">Email</label>
+       <input type="email" name="email" id="email" required>
+
+       <label for="Age">Age</label>
+       <input type="number" name="age" id="age">
+
+       <label for="Type of Feedback">Feedback</label>
+       <select name="feedback" id="feedback">
+        <option value="Positive">Positive</option>
+        <option value="Negative">Negative</option>
+        <option value="Normal">Normal</option>
+       </select>
+
+       <label for="comments">Additional Comments</label>
+       <textarea name="comments" id="comments"></textarea>
+
+       <button id="btn">Submit Feedback</button>
+
+    </form>
+    </main>
+</body>
+</html>
